@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Princesa Disney Lesly Michel Valdez Velázquez 💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Parisienne&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffeef8, #e6f2ff, #f8e6ff, #fff8e1);
+            background-size: 400% 400%;
+            animation: gradientShift 12s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Parisienne', cursive;
+            overflow-x: hidden;
+            padding: 10px;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(255, 182, 193, 0.4);
+            max-width: 95%;
+            width: 100%;
+            animation: fadeInUp 1.8s ease-out;
+            position: relative;
+            z-index: 10;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .crown {
+            font-size: 3rem;
+            color: #ffd700;
+            text-shadow: 0 0 10px #ffcc00;
+            animation: glow 2s ease-in-out infinite alternate;
+            margin-bottom: 10px;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #ffcc00; }
+            to { text-shadow: 0 0 20px #ffcc00, 0 0 30px #ff9900; }
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.8rem;
+            color: #ff69b4;
+            margin: 15px 0;
+            text-shadow: 2px 2px 5px rgba(255, 105, 180, 0.4);
+            line-height: 1.2;
+        }
+
+        .princess-name {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            color: #ff1493;
+            margin: 20px 0;
+            opacity: 0;
+            animation: floatPrincess 4s ease-in-out infinite forwards;
+            animation-delay: 1s;
+            text-shadow: 1px 1px 4px rgba(255, 105, 180, 0.5);
+            line-height: 1.3;
+        }
+
+        @keyframes floatPrincess {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(3deg); }
+        }
+
+        .castle {
+            font-size: 4rem;
+            margin: 20px 0;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #d81b60;
+            margin: 18px 0;
+            line-height: 1.6;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .heart {
+            color: #ff1493;
+            font-size: 2rem;
+            animation: pulse 1.5s infinite;
+            display: inline-block;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .song-section {
+            background: rgba(255, 248, 225, 0.9);
+            border-left: 4px solid #ff69b4;
+            padding: 18px;
+            margin: 25px 0;
+            border-radius: 12px;
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+
+        .song-title {
+            font-size: 1.4rem;
+            color: #ff1493;
+            margin-bottom: 12px;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .play-song {
+            cursor: pointer;
+            color: #ff69b4;
+            text-decoration: underline;
+            font-weight: bold;
+            font-size: 1rem;
+            display: block;
+            margin-top: 12px;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 14px 30px;
+            font-family: 'Parisienne', cursive;
+            font-size: 1.4rem;
+            background: linear-gradient(45deg, #ff69b4, #ff1493, #ffd700);
+            background-size: 200% 200%;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(255, 105, 180, 0.4);
+            transition: all 0.3s ease;
+            min-width: 200px;
+            animation: buttonPulse 2s infinite;
+        }
+
+        button:hover, button:active {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.6);
+            background-position: 100% 0;
+        }
+
+        @keyframes buttonPulse {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        /* Sparkles optimizados para móvil */
+        .sparkles {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .sparkle {
+            position: absolute;
+            color: #ffd700;
+            font-size: 1.5rem;
+            animation: sparkle 3s linear infinite;
+            opacity: 0;
+        }
+
+        @keyframes sparkle {
+            0% { opacity: 0; transform: translateY(0) scale(0) rotate(0deg); }
+            50% { opacity: 1; transform: translateY(-40px) scale(1) rotate(180deg); }
+            100% { opacity: 0; transform: translateY(-80px) scale(0) rotate(360deg); }
+        }
+
+        /* Ajustes para pantallas pequeñas */
+        @media (max-width: 480px) {
+            h1 { font-size: 2.4rem; }
+            .princess-name { font-size: 1.9rem; }
+            .crown { font-size: 2.5rem; }
+            .castle { font-size: 3.5rem; }
+            p { font-size: 1rem; }
+            .song-section { padding: 15px; font-size: 0.9rem; }
+            .song-title { font-size: 1.3rem; }
+            button { font-size: 1.3rem; padding: 12px 25px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="sparkles" id="sparkles"></div>
+    
+    <div class="container">
+        <div class="crown">👑</div>
+        <h1>Mi Princesa Disney</h1>
+        
+        <div class="princess-name">Lesly Michel Valdez Velázquez</div>
+        
+        <div class="castle">🏰</div>
+        
+        <p>Eres mi princesa favorita de todos los cuentos Disney, <br>
+           la que ilumina mi mundo como ninguna otra. <span class="heart">💖</span></p>
+        
+        <p>Con tu sonrisa, cada día es una aventura mágica, <br>
+           llena de amor, sueños y finales felices eternos.</p>
+        
+        <div class="song-section">
+            <div class="song-title">🎵 Sueño Es un Deseo del Corazón (de Cenicienta) 🎵</div>
+            <p>Soñar es desear la dicha en el porvenir.<br>
+            Lo que el corazón anhela, se sueña y se suele vivir.<br>
+            Si amor es el bien deseado, en dulces sueños llegará.<br>
+            No importa cuán difícil sea, en tanto tú lo creas,<br>
+            será realidad tu soñar.<br>
+            <span class="play-song" onclick="playSong('https://youtu.be/fZSZMp32XaA?list=RDfZSZMp32XaA')">▶️ Reproducir Canción</span></p>
+        </div>
+        
+        <p class="heart">❤️</p>
+        
+        <p>Te amo más que todas las estrellas en el cielo de Agrabah <br>
+           y todos los castillos encantados del reino. 🏰✨</p>
+        
+        <button onclick="showLove()">¡Eres mi Final Feliz! 💕</button>
+    </div>
+
+    <script>
+        // Sparkles optimizados
+        function createSparkle() {
+            if (window.innerWidth < 480) return; // Menos en móviles
+            const sparkle = document.createElement('div');
+            sparkle.classList.add('sparkle');
+            sparkle.innerHTML = '✨';
+            sparkle.style.left = Math.random() * 100 + 'vw';
+            sparkle.style.top = Math.random() * 100 + 'vh';
+            sparkle.style.animationDelay = Math.random() * 2 + 's';
+            document.getElementById('sparkles').appendChild(sparkle);
+
+            setTimeout(() => sparkle.remove(), 3000);
+        }
+
+        // Solo en pantallas grandes
+        if (window.innerWidth > 480) {
+            setInterval(createSparkle, 600);
+            for (let i = 0; i < 8; i++) {
+                setTimeout(createSparkle, i * 200);
+            }
+        }
+
+        function showLove() {
+            alert('¡TE AMO, MI PRINCESA DISNEY! 👑💖\nEres mi cuento favorito, mi Rapunzel, mi Cenicienta, mi todo. ¡Vivamos felices para siempre! 🏰✨');
+        }
+
+        function playSong(url) {
+            window.open(url, '_blank');
+        }
+
+        // Mostrar nombre
+        setTimeout(() => {
+            document.querySelector('.princess-name').style.opacity = '1';
+        }, 1000);
+    </script>
+</body>
+</html>
